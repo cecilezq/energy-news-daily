@@ -1,99 +1,170 @@
 {
-  "updated": "2026-12-10 15:01 UTC",
+  "updated": "2026-12-11 16:03 UTC",
   "sections": {
     "global": [
       {
-        "title": "Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock",
-        "link": "https://electrek.co/2026/12/10/elon-musk-spacex-wouldnt-pay-up-tesla-tsla-stock/",
-        "summary": "Tesla (TSLA) stock closed at $364.70 on Tuesday, just 2.6% higher than on the same day five years ago. Over those five years, the S&P 500 gained 54%. And the one buyer with every reason to pay up for Tesla, Elon Musk’s own SpaceX, just walked away rather than pay much of a premium for it. more…",
+        "title": "Wheel-E Podcast: StepRanger review, NYC bans Class 3 e-bikes, more",
+        "link": "https://electrek.co/2026/12/11/wheel-e-podcast-stepranger-review-nyc-bans-class-3-e-bikes-more/",
+        "summary": "This week on Electrek’s Wheel-E podcast, we discuss the most popular news stories from the world of electric bikes and other nontraditional electric vehicles. This time, that includes a test of the StepRanger 60V electric wagon, NYC’s new ban on Class 3 e-bikes, and an up-close look at the latest AL",
+        "published": "2026-12-11",
+        "source": "Electrek"
+      },
+      {
+        "title": "Nissan invests $1.4 billion in US factories — and not a single EV",
+        "link": "https://electrek.co/2026/12/11/nissan-1-4-billion-us-manufacturing-investment-no-evs/",
+        "summary": "Not one battery-electric vehicle made the cut in Nissan’s new $1.4 billion US manufacturing plan. The money goes to gas engines, hybrids, and V6 trucks and SUVs at its plants in Tennessee and Mississippi. The headline product is a V6-powered Xterra, built in Canton, Mississippi. That’s the same fact",
+        "published": "2026-12-11",
+        "source": "Electrek"
+      },
+      {
+        "title": "CN takes delivery of its first-ever 2.7 MWh Wabtec electric switcher locomotive",
+        "link": "https://electrek.co/2026/12/11/cn-takes-delivery-of-its-first-ever-2-7-mwh-wabtec-electric-switcher-locomotive/",
+        "summary": "Canadian National (CN) became the latest North American railroad operator to bring battery power to its freight operations, after taking delivery of its first-ever Wabtec FLXdrive electric switcher earlier this week. more…",
+        "published": "2026-12-11",
+        "source": "Electrek"
+      },
+      {
+        "title": "Where no man has gone before: Sandvik underground drill has a robot captain",
+        "link": "https://electrek.co/2026/12/11/where-no-man-has-gone-before-sandvik-underground-drill-has-a-robot-captain/",
+        "summary": "Built to showcases how AI, electrification, and digital connectivity can work together as part of an intelligent, mine-wide operating system to improve safety and productivity, this new electric drill rig concept from Sandvik promises a look into the future of surface drilling. more…",
+        "published": "2026-12-11",
+        "source": "Electrek"
+      },
+      {
+        "title": "US wind power jumped 9.4% – here’s what to expect in 2027",
+        "link": "https://electrek.co/2026/12/10/us-wind-power-jumped-9-4-percent-what-to-expect-in-2027/",
+        "summary": "US wind farms generated 9.4% more electricity in the first nine months of 2026 than they did a year earlier. And the US Energy Information Administration (EIA) expects the country to add nearly 10 gigawatts (GW) of wind capacity in 2027, bringing the total to 179 GW by year-end. That’s about 20 GW m",
         "published": "2026-12-10",
         "source": "Electrek"
       },
       {
-        "title": "Renault to sell Geely, Zeekr, and Lynk & Co cars in Brazil, Korea, Argentina",
-        "link": "https://electrek.co/2026/12/10/renault-geely-zeekr-lynk-co-distribution-brazil-korea-argentina/",
-        "summary": "Renault Group is about to start selling three more Chinese car brands. Under new agreements with Geely Auto Group announced today, Renault’s operations will distribute Zeekr and Lynk & Co in Brazil, Geely-branded cars in South Korea, and Geely’s electrified lineup in Argentina. It’s the latest step ",
+        "title": "BYD is overhauling the Dolphin with ‘cutting-edge’ technology",
+        "link": "https://electrek.co/2026/12/10/byd-overhauling-dolphin-with-cutting-edge-technology/",
+        "summary": "BYD is updating its popular electric hatch, which starts at about $15,000 in China, with a new look and its latest “cutting-edge” technologies. Here’s our first look at the new Dolphin. more…",
         "published": "2026-12-10",
         "source": "Electrek"
       },
       {
-        "title": "Harley-Davidson’s electric motorcycle company LiveWire just filed for bankruptcy, but there’s more",
-        "link": "https://electrek.co/2026/12/10/harley-davidsons-electric-motorcycle-company-livewire-just-filed-for-bankruptcy-but-theres-more/",
-        "summary": "LiveWire, the electric motorcycle company spun out of Harley-Davidson, has filed for Chapter 11 bankruptcy protection, marking a dramatic turn for one of the most prominent electric motorcycle brands in the US. more…",
+        "title": "This new no-defrost heat pump can heat down to −31F (−35C)",
+        "link": "https://electrek.co/2026/12/10/this-new-no-defrost-heat-pump-can-heat-down-to-%e2%88%9231f-%e2%88%9235c/",
+        "summary": "Worksport is putting a cold-climate heat pump into production that’s designed to keep your home warm without pausing to defrost. Its subsidiary, Terravis Energy, will use the first AetherLux units in a commercial pilot. more…",
         "published": "2026-12-10",
         "source": "Electrek"
       },
       {
-        "title": "Uber EV drivers can now fast-charge without leaving the app",
-        "link": "https://electrek.co/2026/12/10/uber-ev-drivers-can-now-fast-charge-without-leaving-the-app/",
-        "summary": "Uber EV drivers in Los Angeles, San Francisco, and San Diego can now find a DC fast charger, start a session, and pay for it right in the Uber Driver app – and Electrify America is the first network to join Charge with Uber. more…",
+        "title": "BMW’s new i3 is getting a wagon sibling — Here’s an early look",
+        "link": "https://electrek.co/2026/12/10/bmws-new-i3-getting-wagon-sibling-early-look/",
+        "summary": "The new BMW i3 sedan already offers more range than nearly any other EV, ultra-fast charging, and BMW’s Neue Klasse tech. Soon, it will get a wagon sibling. more…",
         "published": "2026-12-10",
         "source": "Electrek"
       },
       {
-        "title": "Global EV sales hit a 2026 high as plug-in hybrids stumble",
-        "link": "https://electrek.co/2026/12/09/global-ev-sales-hit-a-2026-high-as-plug-in-hybrids-stumble/",
-        "summary": "Global EV sales hit 2.26 million in November, the best month of 2026 so far. Sales rose 11% year over year and 8% from October, according to Benchmark Mineral Intelligence. Fully electric vehicles (BEVs) drove the increase, with sales up more than 20% from a year earlier, while plug-in hybrid (PHEV)",
+        "title": "Banning Chinese EVs won’t save US auto, merely hasten its demise",
+        "link": "https://electrek.co/2026/12/10/house-passes-bill-to-make-cars-more-expensive-hasten-us-autos-demise/",
+        "summary": "The US House of Representatives has passed a bill that would ban Chinese autos from even entering the US for the next 15 years, the latest sign of America’s absolute surrender of the global US auto industry to China. The bill will make cars more expensive for Americans, restrict the country from hav",
         "published": "2026-12-10",
         "source": "Electrek"
       },
       {
-        "title": "Volkswagen turned its compact electric SUV into a pint-sized minivan",
-        "link": "https://electrek.co/2026/12/09/volkswagen-turns-compact-electric-suv-into-pint-sized-minivan/",
-        "summary": "The new Volkswagen ID. Cross toCargo is now available to order starting at about $26,000 (€23,995), a fully electric “minivan” based on its compact SUV. more…",
-        "published": "2026-12-09",
-        "source": "Electrek"
-      },
-      {
-        "title": "Mumbai just launched a flying electric ferry that could cut 2-hour trips to 20 minutes",
-        "link": "https://electrek.co/2026/12/09/mumbai-just-launched-a-flying-electric-ferry-that-could-cut-2-hour-trips-to-20-minutes/",
-        "summary": "Mumbai has officially launched its first Candela P-12 electric hydrofoil ferry, bringing one of the more interesting forms of electric transportation to one of the world’s most congested cities. more…",
-        "published": "2026-12-09",
-        "source": "Electrek"
-      },
-      {
-        "title": "EVE claims insane 100C battery cell that charges in 36 seconds",
-        "link": "https://electrek.co/2026/12/09/eve-energy-100c-battery-cell-36-second-charge/",
-        "summary": "EVE Energy, the Chinese company making the large cylindrical cells in BMW’s new iX3, has unveiled a racing battery cell it says can charge and discharge at more than 100C. At that rate, a full charge of the cell takes 36 seconds or less. EVE is calling it “a battery that shouldn’t exist.” But the co",
-        "published": "2026-12-09",
-        "source": "Electrek"
-      },
-      {
-        "title": "Hyundai’s hydrogen EV drove 912 miles straight, beating Toyota’s world record",
-        "link": "https://electrek.co/2026/12/09/hyundais-hydrogen-ev-drove-912-miles-straight-beating-toyotas-world-record/",
-        "summary": "Hyundai drove the hydrogen-powered Nexo for 912 miles (1468.95 km) without stopping to refuel, setting a new Guinness World Record previously held by Toyota. more…",
-        "published": "2026-12-09",
-        "source": "Electrek"
-      },
-      {
-        "title": "Velotric 70-mile Breeze 1 e-bike hits new $1,599 low, EcoFlow flash sale drops 800W alternator charger to new $209 low, more",
-        "link": "https://electrek.co/2026/12/09/velotric-breeze-1-e-bike-ecoflow-flash-sale-800w-alternator-charger-more/",
-        "summary": "Our midweek Green Deals is packed with low prices, starting with Velotric’s 70-mile Breeze 1 Cruiser e-bike with a FREE $150 bundle at a new $1,599 low in the brand’s Winter Sale. Right behind that we have an EcoFlow 48-hour holiday flash sale, with three power station bundles alongside the 800W Alt",
-        "published": "2026-12-09",
+        "title": "Heybike offers up to $858 Christmas e-bike savings + exclusive lows from $799, Anker SoloCam E42 4K solar camera/kits, more",
+        "link": "https://electrek.co/2026/12/10/heybike-christmas-sale-e-bike-anker-solocam-e42-4k-solar-camera-more/",
+        "summary": "Leading our pack of today’s deals is the Heybike Christmas Sale with up to $858 savings on e-bikes, including the continuing exclusive deals led by the 100-mile Hybrid Longest-Range Commuter e-bike at a $1,199 low. We also spotted the Anker SoloCam E42 4K Solar Security Camera down at a $100 low, as",
+        "published": "2026-12-10",
         "source": "Electrek"
       }
     ],
-    "southeast_asia": [],
+    "southeast_asia": [
+      {
+        "title": "Southeast Asian countries have released four times more long-term renewable energy policies than fossil fuel policies since the Iran war - Zero Carbon Analytics",
+        "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOUEMtUDRIak9qeV9OOVVfeDVSWnl0dl9CTDU0M0FQa2J0TkhUZDJKTWpBblVVcHpleVFVRV9QUG9LS3FfQ2dYZmpySzZBUWN4WDE0SlN5UWc0TndBa0o1WEcwQ0VFSmdrbUZ5S29LQk43Tng1djVjWl9RWkJEUkNDaWxCbHlBVmQtSWtBY0ltblExMEtxM3BtNi1xRmhUbkN0WFo5bjJraUV1ZzZLekNGMzFxeWdQM3hGRVhtZEMycE8tejYzWVh4b1k2QmozSHEzRktlb21jZFJHUTRkRUNucWsySmE2RU9vMTdZR2lFSXptblpLZlNNcmxjd0d0RkNIU0JkOEdvWjA?oc=5",
+        "summary": "Southeast Asian countries have released four times more long-term renewable energy policies than fossil fuel policies since the Iran war&nbsp;&nbsp;Zero Carbon Analytics",
+        "published": "2026-09-24",
+        "source": "\"renewable energy solar wind storage southeast asia vietnam thailand indonesia malaysia philippines\" - Google News"
+      },
+      {
+        "title": "Funding Southeast Asia’s renewable investment through import savings - Institute for Energy Economics and Financial Analysis (IEEFA)",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU1BHM3hPcERReXhDSHdLNW5jVGgwSEx3YkYyY1drbmJzeUtGaU5HcTlpR0VEcmJPbWZRaVhCR3Q2ZUwwUmd4SElKRnRLSjFROXlLTjZvNWdPZlg0V0dSOEFacVprdHpQaTlSeE01S1ZkRWZsRFhJNE8zV0V6WkFrcG9xTktodUtpV3FVRjJmbkh5UlJDcF95MEcyYw?oc=5",
+        "summary": "Funding Southeast Asia’s renewable investment through import savings&nbsp;&nbsp;Institute for Energy Economics and Financial Analysis (IEEFA)",
+        "published": "2026-09-29",
+        "source": "\"renewable energy solar wind storage southeast asia vietnam thailand indonesia malaysia philippines\" - Google News"
+      },
+      {
+        "title": "Octopus launches $600M Asia clean energy fund - TNGlobal",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTlJyT2FiLTlhbzdyWF9wbnpMc1JNSTZzZF9uZEtoQ3FIN0pMbFJoRVlGUGtCekZDWmZaaVR0amstYlp6elM3UzlaUFNEaVlBMUViZHp5TjJ5YVZId0Q2dlRCSEc2Tk96RnByclJTbWNjd1R0Q2VqekFOOVRVQW4yVVZwbkUxRDZX?oc=5",
+        "summary": "Octopus launches $600M Asia clean energy fund&nbsp;&nbsp;TNGlobal",
+        "published": "2026-11-13",
+        "source": "\"renewable energy solar wind storage southeast asia vietnam thailand indonesia malaysia philippines\" - Google News"
+      },
+      {
+        "title": "Five Southeast Asian countries are planning 49 GW of new gas capacity. Solar could produce the same power for USD 45 billion less - Zero Carbon Analytics",
+        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNelFXOEJ0TE55WmRGRDkxZTBXcWN5OUthNVpoQUlKemFMYWRIOGdsUmxkeHFtVGt3RFJ2TTJLRzItZ2RtUnF6X0oxNHdidXpkWXA3V0NMQ0dZbHR4RHZqWHpPZW45UWZZeXV1YVlTTGdZV1Z2c1pwcnpyejRFM2tMYUliUVl4VlFDY2RYSzViTDhUeWNxWUZYd2JsYWtzRjYta2R0TUtINVZ0Yy1xakZhYjREVXh5eWh4emhxTGxXODRVTXRDX3V6UE96STVkVmQ2Y0dUS3pSRk1SQzRlNnpUY0M0eWRjbDZUUy1SNlRTOS1wM1hjbW5sZmYwa0tSdw?oc=5",
+        "summary": "Five Southeast Asian countries are planning 49 GW of new gas capacity. Solar could produce the same power for USD 45 billion less&nbsp;&nbsp;Zero Carbon Analytics",
+        "published": "2026-09-30",
+        "source": "\"renewable energy solar wind storage southeast asia vietnam thailand indonesia malaysia philippines\" - Google News"
+      },
+      {
+        "title": "British energy firm launches investment fund to power alternative energy projects in Asia - IOM3",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN1hfZzcxTnYzSjE3MUxqa2k3cVNOMlJxWXJOZ0U2Rk51RkxlSEhjTC1xemtnc1loU0k5X1JhSFlNUjIzOGszWllzVXA3ZWIyek5SOWJ6TF90Ykt4Ni1id1dsUUJBWkk0c3M5b2VCV2FWSE5TbjJRQXcyME14Nk5MS1hocVZjYTYycWlKYjk0S0lzc195M0dVMDJCZzIzdGl4LVRnTGRMVThLRzZVRUZFUVNpMHFOTG5xcm5vTWFhTHh1dw?oc=5",
+        "summary": "British energy firm launches investment fund to power alternative energy projects in Asia&nbsp;&nbsp;IOM3",
+        "published": "2026-11-11",
+        "source": "\"renewable energy solar wind storage southeast asia vietnam thailand indonesia malaysia philippines\" - Google News"
+      },
+      {
+        "title": "Octopus Energy Launches $600 Million Asia Fund, Begins With 450 MW Solar And 350 MWh Storage Investment In Philippines - SolarQuarter",
+        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWEs0anRXQmRfQ0hNM3FSZ2xQU1ZMc21uTFVGbTRJc3VqdFI4ZXplVE1fLVFhNzRFT3lTeE1GS1ltcG5NQnlqU0h2dWl0emRmOE5wekE5MUpFSGVuUExSbk1EQzJLenRhWVN6VnBicGJQTmIyTEdZR1FuNGJwZnpFSnF3WmY2bUJXdlU0bXJpdktqVmR1YW9fZlVZMW1qYnAwMmtOMkhiVGJJMUp3cjBDT1dCaHBLSW5VcWlTTC1Nc28tWllhSWJOR01KYVJzVzh4Wkk1Vm9Xa0lCTkxnb19kM0VNNmE5MWpy?oc=5",
+        "summary": "Octopus Energy Launches $600 Million Asia Fund, Begins With 450 MW Solar And 350 MWh Storage Investment In Philippines&nbsp;&nbsp;SolarQuarter",
+        "published": "2026-11-11",
+        "source": "\"renewable energy solar wind storage southeast asia vietnam thailand indonesia malaysia philippines\" - Google News"
+      },
+      {
+        "title": "The Iran War Turned Asia’s Fragile Energy Dependence Into an Emergency - Council on Foreign Relations",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOUVCX3Izbld2OTdfNTlVVlBhU3k2cXY1Qk50bEFScTlTY1RrYVh0WV8wdHRlaFgwU0drYW41MG0yUnBwM09TM3VFMGhtNGNkSmhfZzZpYldJa2hjTVlBQzl3TG1HalpzRzdIVHF6QkV6eTh1UG9jZ200RklEeTU4clM3QkRDM243cVN6LVBsaTJ1SmlaSGtGS25QSi0ybTA?oc=5",
+        "summary": "The Iran War Turned Asia’s Fragile Energy Dependence Into an Emergency&nbsp;&nbsp;Council on Foreign Relations",
+        "published": "2026-06-23",
+        "source": "\"renewable energy solar wind storage southeast asia vietnam thailand indonesia malaysia philippines\" - Google News"
+      },
+      {
+        "title": "Southeast Asia's energy transition enters a new phase - Vietnam Investment Review - VIR",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSDk0azdWekIxS3NxUjlsNUdzVVVxbldzNmZoTm93eER2V2xDMDgwV2dSeDV5WlNLbGUzX1FEZnd5S3pGUm5kNkc3cTlFT2M3eGE3T3R0cDFzNnQ1RTgwbXdJNm5zd2JOZER5VkNGY1J5ci1oNzYyNFRXTjdUNXVlb0JObVBrcVYzYWlv?oc=5",
+        "summary": "Southeast Asia's energy transition enters a new phase&nbsp;&nbsp;Vietnam Investment Review - VIR",
+        "published": "2026-07-06",
+        "source": "\"renewable energy solar wind storage southeast asia vietnam thailand indonesia malaysia philippines\" - Google News"
+      },
+      {
+        "title": "PH leads Asean in renewable policy surge - Inquirer.net",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR0JiMVJMU1o5dXVoMEZrZ2hlSEgtZG9qWTZSMzM4Si03dDRsM1FDRTZyMDBHT3hKWmVXN096Mi16Y1F5dkhTR0dMUW4yWlpoMmdiN21acHpLZGM1NnZuZjNvTlk3R2Rzd0EzdU1FTlpKMzNDZlF6amVRTzVyM01pWjFxZ9IBiAFBVV95cUxOUm02U1R1VmFKZzhjMWdHOFBReEZCd2tQSE5GVWVVS0U0czFPZlRUejJMcUpKQldrU3BRQWVucVFfUXRpcEhxWUJVZnVyM2NPazExdTQtQ1NQekhzclA2VS0tb0hMdkpWR1JDZHpnbWxtZlFJN1plTXlHNU1DX1hwbkg3UXl4SmJr?oc=5",
+        "summary": "PH leads Asean in renewable policy surge&nbsp;&nbsp;Inquirer.net",
+        "published": "2026-09-29",
+        "source": "\"renewable energy solar wind storage southeast asia vietnam thailand indonesia malaysia philippines\" - Google News"
+      },
+      {
+        "title": "Grid bottlenecks threaten Southeast Asia's energy transition, report says - Asian Power",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNkxIT0JZRjMtS1NVai1SSjJfaV9STzN5Rmd3cFhTcmhLM2Z6M2NjU1BfYXpGMjJIOWNzaThqeEJISHNkV0tWZThVbkk3ai1pU0h2TGhJN0tqSktiWjNpR05ZN3JGbXhFeGtNTHN6R2xwemtfbXNHcWVsTkFVblVScjFpZ3ZPOENIRTBMYjNkZ0FRcE1JRV8wOGs4bGZWZ0NCZzc2WndoYUgtSjUwWnVpSGtFTnZHbThrV0E?oc=5",
+        "summary": "Grid bottlenecks threaten Southeast Asia's energy transition, report says&nbsp;&nbsp;Asian Power",
+        "published": "2026-07-08",
+        "source": "\"renewable energy solar wind storage southeast asia vietnam thailand indonesia malaysia philippines\" - Google News"
+      }
+    ],
     "china": [
       {
-        "title": "Global solar growth slumped this year — but the boom isn’t over - Canary Media",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQenphQlIzT2J3YUVfOGJCSENzZ1F2TVgwQ2M0dTN3VU15T2tHZW5FZDJxbFlQLUx3cFhLX0lIMkhjTVdZVG5DU3RZa3Zxa2VvRGY4dkhQMUo4bXN3S0k0dGlSOW1DYXhEQncxbDlXM1p5OEowcUI2dnFB?oc=5",
-        "summary": "Global solar growth slumped this year — but the boom isn’t over&nbsp;&nbsp;Canary Media",
-        "published": "2026-12-08",
+        "title": "China’s Solar Panel Makers Learn to Live With Supply Glut - Bloomberg.com",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc3Z4RnlPazhod0tyVGd0c1dlZk1hUVBwbm5LWUNiSy0tRkRrOGdUVG0yQkFaUWhONUxoTkVBT2dKUUdtNGtwQXN6QUtEZlJfalBiSEE3QWhUclFhSjZ6eWFnZmNncVk1OUw0U2UxamIyejdNcmJiOFVQaUlZQ1BhbV9DNU5zWHg4NlNHSmZoclNKUGZPVzVXNlp4WTcwMVhVOFhCbmVXdmdYTVliNFdhaW9QaXg?oc=5",
+        "summary": "China’s Solar Panel Makers Learn to Live With Supply Glut&nbsp;&nbsp;Bloomberg.com",
+        "published": "2026-12-11",
         "source": "\"china solar wind storage renewable energy new energy\" - Google News"
       },
       {
-        "title": "China tightens grid connection deadlines to speed up renewables - Renewables Now",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNWRBXzNGTGtfa1ZUSE1qUTJyQmotNHFfNHBsN3BoMGJ4aWxBYTVUeXptd2M1SHI3Yk5TN1Nwa2NDd0R3dWlZdENZdWtuTVRJeV9OX2dSWm5OanVTeDlpTGlyM3NIZUNmazhyaWxmYklNZ2ItbENWVzBrS3NhMHNDal9aT1R1ZDdWU1Y3U19ETnVLYVJnZEl2cFBWM01WbjZkcjhRY1ln?oc=5",
-        "summary": "China tightens grid connection deadlines to speed up renewables&nbsp;&nbsp;Renewables Now",
-        "published": "2026-12-10",
+        "title": "China connects world’s first 350 MW storage plant to grid, enough for 200,000 homes - Interesting Engineering",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZm5mYWVtYURGMGlQQjNZdXVENUlNeDhkSVpRTkEyNnFyRy1EcVZESnF3dmhhN2o3ODczTWVfT3ZfOGo3NnFBSnA2YVdHUldhallBUVppdDVEbnlQdTlEWFBnMjBKcVpCcFNCeWxfYzNPTjRoV1VldFlrNEdEWTFUa2s5SjJPMF9sc3ZhaXRBcmhqSnJiOWd0cWZUSQ?oc=5",
+        "summary": "China connects world’s first 350 MW storage plant to grid, enough for 200,000 homes&nbsp;&nbsp;Interesting Engineering",
+        "published": "2026-12-11",
         "source": "\"china solar wind storage renewable energy new energy\" - Google News"
       },
       {
-        "title": "China Group Brings ‘Zero-Power’ Grid Connection Project Online - POWER Magazine",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYjYtN0lwdk41Znl1cTlvNUhLUmRVZUxTWHdUcmNPTEl4R2gtdGlMYmtwYnJ6S1F0STlRazdSRXM2enhGcm5faU5rc0pNR1RGVjZNZXpfbkVac1BkSUFiOGthXzVzeEw4RGFRdUNTVmFrOXg5SGhPeThBb0tEaWZhV0k0akZVdkU1Y21PdUtSUQ?oc=5",
-        "summary": "China Group Brings ‘Zero-Power’ Grid Connection Project Online&nbsp;&nbsp;POWER Magazine",
-        "published": "2026-12-07",
+        "title": "China connects 200-MW energy storage facility in Gobi Desert - Renewables Now",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUUhIMnpQVUt5ZTF3VjhpWEZjSW9tcmxEUkhOam5YenFyUDdjMlZRX0V4cGJCZHJXMDJYZGplc1RuMUk1c2kwdjNLZGJSeDEwWFBjNEYtdHliN3pEY0tSczdqZ3V2bzdhNGYtdUliRDZWM3plRWo2MDB6R0hHM0Q5ank0T0YybWNiM0pobkRBdVJEcEVfX0U3bUMxMS1kZmFYalE?oc=5",
+        "summary": "China connects 200-MW energy storage facility in Gobi Desert&nbsp;&nbsp;Renewables Now",
+        "published": "2026-12-11",
         "source": "\"china solar wind storage renewable energy new energy\" - Google News"
       },
       {
@@ -104,10 +175,10 @@
         "source": "\"china solar wind storage renewable energy new energy\" - Google News"
       },
       {
-        "title": "Coal glut, rigid power system hold back China’s energy transition - Climate Home News",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeF9jRTZsV0lmbzlxQ3dVTTdkX2V3c0QwZFZWV0l4X3V0V2tlYk1mcnFxMWJ6c0Z3X0didXdLUGdqTkMxdHVkMHlieG1JSHQ1V18tSWFCVTVKQmxCaUV4YUJtU0RfcXlNNjEyYzVRN185ZjVOMkMtd0otS19lN3B6Q2d5MnY2STdpZUt4SXAwRGYxZlBkRWlfM1I4RjJmV01raWFVaGc3WnVZalA2WXc?oc=5",
-        "summary": "Coal glut, rigid power system hold back China’s energy transition&nbsp;&nbsp;Climate Home News",
-        "published": "2026-12-08",
+        "title": "Chinese PV Industry Brief: PV exports up 16.9% as output falls - pv magazine Global",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSEZBODNGbjJXTWZST29PWDVfYVZJWDNUNV9aS0ZERXo1aGRtVGJuR25icDAzd3RjYUZFTkg3WHplUnZtcWR4UU9uN2h4dnhVbDJWaURtUEd6OUd5aHdrMFpyZldOQXVVN1lwekpGbjk0MVZKX3hPVE00TTFEOUpWcXhybVVucEFjazFHYVhTaUxfbnhET2p5WUoyS0E4Rm5hUVE?oc=5",
+        "summary": "Chinese PV Industry Brief: PV exports up 16.9% as output falls&nbsp;&nbsp;pv magazine Global",
+        "published": "2026-12-11",
         "source": "\"china solar wind storage renewable energy new energy\" - Google News"
       },
       {
@@ -118,31 +189,31 @@
         "source": "\"china solar wind storage renewable energy new energy\" - Google News"
       },
       {
-        "title": "China upgrades coal plant with 480 MWh molten salt storage - Interesting Engineering",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ1AwTU1xX000WmY5a3hpdWk2LW4yZ2dfalBfSWw1TE1obEUxVlJ4djlYYmg5a1B2bm0xZ1lreE9BV0xCRFZISktWN2xfMERuLVhIYlowYjFqS215S2hmUEVWTWs0YjhMd09ISUtxalpZRzJSTFZYUVdRaGFKcExrcXFwekI?oc=5",
-        "summary": "China upgrades coal plant with 480 MWh molten salt storage&nbsp;&nbsp;Interesting Engineering",
-        "published": "2026-12-07",
+        "title": "Why America’s Energy Future Depends on Chinese Industry - The National Interest",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUV9nb1RIWUkwTHR0bXptZHoxd1pNU1JKOUhLZERFb05XNEpqY2JTMnZFdlI1ZFpEV1I2c3Q3S0wtNkl0bXdrOThGOXZRZHpIR2pqXy1IWjV4Q1ZnQWhHZVQ1MWtRbXc0cEttQ0pYR2FtSFlZVk9CWFFGRHNFb2xsUWFSWWxuVWtNVGJ5UjlIUlgyWE03cjg1dGhHeUR0R2drOS1r?oc=5",
+        "summary": "Why America’s Energy Future Depends on Chinese Industry&nbsp;&nbsp;The National Interest",
+        "published": "2026-12-11",
         "source": "\"china solar wind storage renewable energy new energy\" - Google News"
       },
       {
-        "title": "China imposes stricter grid connection deadlines for renewables - pv magazine Global",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNFFWQmttdklJUWtIdjRrYU9UYjV6bjdYZXZBRTJRN0pXa25WbGRoSEhrMzY1b1VmWnRWTEtSNG83OVpYM1VVRVhCbTd0b1Y2UmFYNkxzbDF1dThIeE5Wam15dm9ZTTdmaW04ZzdlZlZaU3hzcndZcjB0bklnM29FcVhxb3hqY1o3TDdQYXJBNXdweGgzbHg2ejg0SklEOHI0VkpZSWRn?oc=5",
-        "summary": "China imposes stricter grid connection deadlines for renewables&nbsp;&nbsp;pv magazine Global",
-        "published": "2026-12-07",
+        "title": "China's 500-MW wind farm installs first turbine 56 miles off the coast - Interesting Engineering",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeWlQUTJrZkdOMzdFVDNNc3VNQUFBSGdXU1RUWkpvcTZDblVRaHRzUUJQbUsteE5ic2ViZk1VTVJzbzgyYTVmM3ZvbU5ocGdKWjdwQzRVbVo5UWNuaGNBT1VTOHRXaWMtdWFoeU9FMUVleEZheGJGcVJrNnZLMnp0cDNFUmlkY3BGcVkwX2FxTDVuWXFCeTVIU2xheC0?oc=5",
+        "summary": "China's 500-MW wind farm installs first turbine 56 miles off the coast&nbsp;&nbsp;Interesting Engineering",
+        "published": "2026-12-10",
         "source": "\"china solar wind storage renewable energy new energy\" - Google News"
       },
       {
-        "title": "China Uses AI Weather Forecasts to Cut Data Center Power Costs - Crude Oil Prices Today | OilPrice.com",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeFMxSl9NRVV4RmtsQjA1RmlKLWFKM2tXdXluS3pvNUctVDF2UHJVOGtLeXZiVmszMjdldHBkME9xMGgxN1poLTlWU0YzVVVUcTV2Rlo2WFF0UlFTZWJsMzJBVUtOYnhFQlpYM2tNVmFOV1hiajlKZ2c3cXN3ZWMxaDJMRmh0eV9NNDUxalFKMFROdU4tM3dxSGpnc0otdzl0elJxM0NjV25SelFHU0dr0gG0AUFVX3lxTFBxblVRZjkzN290QWszQkpMalZIc3RWcS1ta3N5Z0xkaXhtSkhac0o3ZGVKd0V4elJxbTB2cmhQNTN2MDA1MmRrMUZUOW9Relg1NGxMbW9UcUk2bGtGWVRiSlJ1cko5UWhvdzZ4ckRFLXdfY04yVUJvblh5bENBTHF3RGJUSVBJNjJhdnFSTktZUXBVVUtURWlEcGZUY0x1RVhMT2tWakphR3VXSWgxWHhlVUZneA?oc=5",
-        "summary": "China Uses AI Weather Forecasts to Cut Data Center Power Costs&nbsp;&nbsp;Crude Oil Prices Today | OilPrice.com",
-        "published": "2026-12-07",
+        "title": "China delivers world’s first methanol car carrier with 82-foot sails, 7,800-car capacity - Interesting Engineering",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV1ZVRklIZl9zOTlaSlMtc1VUNXhuY2tiSlRYWDYtMkJiWlBPWngxXzlKb3JwekJNUm8ybmZHb2hsNkpISVA0alJxVEM4dEJiaUhaNnd1RHA3YXhoX2swYl9rVVZWMVBjOTZzMmRRbnRLSGh3d3F3T0tCRU51SWNsSmhLdFg5Wkdn?oc=5",
+        "summary": "China delivers world’s first methanol car carrier with 82-foot sails, 7,800-car capacity&nbsp;&nbsp;Interesting Engineering",
+        "published": "2026-12-10",
         "source": "\"china solar wind storage renewable energy new energy\" - Google News"
       },
       {
-        "title": "China's Offshore Wind Power Capacity Smashes Through 50 GW Milestone - Crude Oil Prices Today | OilPrice.com",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcDJHWHpmZXluZUYtQnZpVlROUmJfeUdBandJVmhOR1NvSHhqeUlrYVppVXJkX3QwX1BqMXoxUVZ1UFZ4aVlvc3Jmc1c5bWlzLVZnaHhrbzRxV0VHcldYeHFkZWZhSTRDSGZvNTZoeTdwWTl3LWZDdlBFZHBXYjhwYXRNcy04N2F2Rjl1OW5sUzJmaVdwQUo3Z20yWjZKUGdWUlQ2dnVfakpQTlZWQzRCcDBDWVk3TldsT19zeHV2NEfSAcYBQVVfeXFMT29uZEoydHU2NGlteFF6cnF4MUwtNnpBeFBUYUxIamkwYXBHUlhXSVNZMDc5QTIyMHBfd00zTmJtLTIxdzhUb09pMFhGczB4SkhPZ1BzdGdnRDVGUWVWWHJUVXMzcHQyWTY5V1VIY054T05lLU5hSkdNX3hMaGxMRmZpeUJWbGl0ZFVjS0hnX01HRXNONkZqVTNsMko3aWMzdWk5NXpBcFRaZmlLby0yQkp1LVpBM1NPQ0o0UVBoemN5Umw1LUZn?oc=5",
-        "summary": "China's Offshore Wind Power Capacity Smashes Through 50 GW Milestone&nbsp;&nbsp;Crude Oil Prices Today | OilPrice.com",
-        "published": "2026-12-07",
+        "title": "Balancing Renewable Energy Boom and Grid Reliability in China - Baker Institute",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdGdaUXJ6SFNuUVluRXpZRlhsX1lMWkd4cWVfd2FFcTNMdVVOT0VWdUlmazVWWkd4ZXVzS0ZPdl9UVzVwR2toYUpmaEo2YVZSNzdleFc0WC1DVmNON2RROEdsa3Myek82UnVuOEZ2dG5GOXZXU3gtTDYtd2J4SExXS2RaQjZCczJ3UTJsQVFmOUxZTVVDY2h4NkMzWFBjbE0?oc=5",
+        "summary": "Balancing Renewable Energy Boom and Grid Reliability in China&nbsp;&nbsp;Baker Institute",
+        "published": "2026-11-16",
         "source": "\"china solar wind storage renewable energy new energy\" - Google News"
       }
     ],
@@ -166,6 +237,13 @@
         "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBfT0ZNdF9CSGJHdnF4dmJIMDA2V0RObGJPcGRfY3FrVmg5T2I4ZlNhVnkzV29iU2xkcGVaeFdmX2tpUnJYd1ZvQVZoUXRmYUN2T043aFd5NzFxTmtqYUJlRlZRYloxdFdLbUU4R29BQXBiMmJobnByaUZKMA?oc=5",
         "summary": "New York hits solar energy milestone&nbsp;&nbsp;WWNY",
         "published": "2026-07-02",
+        "source": "\"renewable energy gigawatt billion investment policy record milestone\" - Google News"
+      },
+      {
+        "title": "Renewable Energy - Invest India",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPQXAyVEtKOEFXa1hxX3J4akFQazE2a21BekVLOTFQT25GYllvWHhMWERoM2pxR3ZKQ0VXU0ZLU254NE8xeHNaUVJUcmFfdTRud0Z4M2Y2Y3FXdGtKUHlRMm1ITVY?oc=5",
+        "summary": "Renewable Energy&nbsp;&nbsp;Invest India",
+        "published": "2026-07-20",
         "source": "\"renewable energy gigawatt billion investment policy record milestone\" - Google News"
       },
       {
@@ -194,13 +272,6 @@
         "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOam90c0JTTldBeHR3T1hzYmJYdHdFZHhaVko3X28yVE5RNlVSWnVhZXI4SUhzSENObDlUZG1mSWl3ODhEblNhTjdhejdDTFpzaE5NczhuSUF4ZXJ4VkxCaVFkUXFDTlM4ZWZRN1BQckdQbWRKNFE1NmlmRDlqakVETUZWQVJkU3ZTLUd6bFZjbGVTTXFzU2xJMld6QlVTb1FIUEFSYm45eVduOGt2MlI0R3R5UzVlN1pzY3AxSkxBLVFtQ0NBdmRicHMyUy1NS0tXSXRNag?oc=5",
         "summary": "$2.16 trillion power boom: Who's investing, where the money is going —and why it matters&nbsp;&nbsp;Gulf News",
         "published": "2026-06-29",
-        "source": "\"renewable energy gigawatt billion investment policy record milestone\" - Google News"
-      },
-      {
-        "title": "Global solar power installations surpass 3-terawatt milestone - Anadolu Ajansı",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS19vQUdkLTdfWmstSERHdjdMdzlIcjMtaE9fWk5Zd1BqUmZmVHRZZWNKS21QcFZKMlRhT1NGVjB3akxuZzJwQTJ4TWdJaklxM0JhVjlDVlJxTVBnZ0VGa3dUNjNyb0hpaWYwR2k3bVE1SmpZdkJ5YVBJY3hJRFpITXJIQkh0RTVqVnp3cE1BYXlhQUZhdlpESWpMSU1STGs5QkR5dksyVTNoWmM?oc=5",
-        "summary": "Global solar power installations surpass 3-terawatt milestone&nbsp;&nbsp;Anadolu Ajansı",
-        "published": "2026-06-24",
         "source": "\"renewable energy gigawatt billion investment policy record milestone\" - Google News"
       },
       {
