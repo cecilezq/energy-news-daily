@@ -1,7 +1,21 @@
 {
-  "updated": "2026-12-13 14:08 UTC",
+  "updated": "2026-12-14 15:16 UTC",
   "sections": {
     "global": [
+      {
+        "title": "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead",
+        "link": "https://electrek.co/2026/12/14/elon-musk-tesla-aws-dojo-compute-spacex/",
+        "summary": "For five years, Elon Musk told Tesla shareholders that the automaker’s Dojo supercomputer could become an Amazon Web Services-style business, renting compute to other companies. Tesla never launched it, and it shut Dojo down in August 2025. Musk does run a giant compute-rental business now. It’s at ",
+        "published": "2026-12-14",
+        "source": "Electrek"
+      },
+      {
+        "title": "Diesel’s dire days continue as Toyota electric workhorse heads down under",
+        "link": "https://electrek.co/2026/12/14/diesels-dire-days-continue-as-toyota-electric-workhorse-heads-down-under/",
+        "summary": "It just gets worse and worse for diesel as Toyota’s electric workhorse heads down under. Australian mining giant Fortescue announced a plan to replace up to 1,000 diesel pickups with electric Hilux models at its giant Pilbara iron ore mines in Western Australia. more…",
+        "published": "2026-12-14",
+        "source": "Electrek"
+      },
       {
         "title": "Ferquiastur goes green with 30 new 1,142 hp IVECO electric semi trucks",
         "link": "https://electrek.co/2026/12/12/ferquiastur-goes-green-with-30-new-1142-hp-iveco-electric-semi-trucks/",
@@ -57,20 +71,6 @@
         "summary": "The greening of global container ports continues at Port of Tauranga Limited in New Zealand, where the nation’s first-ever electric straddle carriers are being put to work, marking another milestone on the path toward cleaner freight. more…",
         "published": "2026-12-11",
         "source": "Electrek"
-      },
-      {
-        "title": "BYD’s new SUV looks like a Defender, but it’s cheaper with more power and EV range",
-        "link": "https://electrek.co/2026/12/11/byds-new-suv-looks-like-defender-cheaper-more-power-and-ev-range/",
-        "summary": "Although it’s banned from being sold in Europe, BYD launched the Ti 7, its alleged “Defender clone,” in the UK and Mexico, where it’s cheaper and more powerful than the real thing. more…",
-        "published": "2026-12-11",
-        "source": "Electrek"
-      },
-      {
-        "title": "Navee NT5 Ultra X scooter $850 low ($1,150 off), Anker security devices 61% off, Yozma IN 10 Pro e-dirt bike low ends soon, more",
-        "link": "https://electrek.co/2026/12/11/navee-nt5-ultra-x-scooter-anker-security-devices-yozma-in-10-pro-e-dirt-bike-more/",
-        "summary": "Closing out this week’s collection of deals is the Navee Christmas EV Sale with up to 60% savings and two varying extra savings codes, like for the NT5 Ultra X Dual-Motor Performance Scooter at a new $850 low ($1,150 off), and more from $400. We’ve also got the Anker eufy Christmas Security Sale lin",
-        "published": "2026-12-11",
-        "source": "Electrek"
       }
     ],
     "southeast_asia": [
@@ -103,6 +103,13 @@
         "source": "\"renewable energy solar wind storage southeast asia vietnam thailand indonesia malaysia philippines\" - Google News"
       },
       {
+        "title": "Southeast Asia's energy transition enters a new phase - Vietnam Investment Review - VIR",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSDk0azdWekIxS3NxUjlsNUdzVVVxbldzNmZoTm93eER2V2xDMDgwV2dSeDV5WlNLbGUzX1FEZnd5S3pGUm5kNkc3cTlFT2M3eGE3T3R0cDFzNnQ1RTgwbXdJNm5zd2JOZER5VkNGY1J5ci1oNzYyNFRXTjdUNXVlb0JObVBrcVYzYWlv?oc=5",
+        "summary": "Southeast Asia's energy transition enters a new phase&nbsp;&nbsp;Vietnam Investment Review - VIR",
+        "published": "2026-07-06",
+        "source": "\"renewable energy solar wind storage southeast asia vietnam thailand indonesia malaysia philippines\" - Google News"
+      },
+      {
         "title": "Octopus launches $600M Asia clean energy fund - TNGlobal",
         "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTlJyT2FiLTlhbzdyWF9wbnpMc1JNSTZzZF9uZEtoQ3FIN0pMbFJoRVlGUGtCekZDWmZaaVR0amstYlp6elM3UzlaUFNEaVlBMUViZHp5TjJ5YVZId0Q2dlRCSEc2Tk96RnByclJTbWNjd1R0Q2VqekFOOVRVQW4yVVZwbkUxRDZX?oc=5",
         "summary": "Octopus launches $600M Asia clean energy fund&nbsp;&nbsp;TNGlobal",
@@ -110,10 +117,10 @@
         "source": "\"renewable energy solar wind storage southeast asia vietnam thailand indonesia malaysia philippines\" - Google News"
       },
       {
-        "title": "Southeast Asia's energy transition enters a new phase - Vietnam Investment Review - VIR",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSDk0azdWekIxS3NxUjlsNUdzVVVxbldzNmZoTm93eER2V2xDMDgwV2dSeDV5WlNLbGUzX1FEZnd5S3pGUm5kNkc3cTlFT2M3eGE3T3R0cDFzNnQ1RTgwbXdJNm5zd2JOZER5VkNGY1J5ci1oNzYyNFRXTjdUNXVlb0JObVBrcVYzYWlv?oc=5",
-        "summary": "Southeast Asia's energy transition enters a new phase&nbsp;&nbsp;Vietnam Investment Review - VIR",
-        "published": "2026-07-06",
+        "title": "British energy firm launches investment fund to power alternative energy projects in Asia - IOM3",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN1hfZzcxTnYzSjE3MUxqa2k3cVNOMlJxWXJOZ0U2Rk51RkxlSEhjTC1xemtnc1loU0k5X1JhSFlNUjIzOGszWllzVXA3ZWIyek5SOWJ6TF90Ykt4Ni1id1dsUUJBWkk0c3M5b2VCV2FWSE5TbjJRQXcyME14Nk5MS1hocVZjYTYycWlKYjk0S0lzc195M0dVMDJCZzIzdGl4LVRnTGRMVThLRzZVRUZFUVNpMHFOTG5xcm5vTWFhTHh1dw?oc=5",
+        "summary": "British energy firm launches investment fund to power alternative energy projects in Asia&nbsp;&nbsp;IOM3",
+        "published": "2026-11-11",
         "source": "\"renewable energy solar wind storage southeast asia vietnam thailand indonesia malaysia philippines\" - Google News"
       },
       {
@@ -136,16 +143,65 @@
         "summary": "PH leads Asean in renewable policy surge&nbsp;&nbsp;Inquirer.net",
         "published": "2026-09-29",
         "source": "\"renewable energy solar wind storage southeast asia vietnam thailand indonesia malaysia philippines\" - Google News"
-      },
-      {
-        "title": "Energy Technologies and Decarbonization in Southeast Asia - CSIS | Center for Strategic and International Studies",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV01HdWdSNnBhdDlhdlVLWjlSNXhhY2xoN2Ywc2lselVBNmt4aVBiX2pIZVRGbjl5elJJV0hlaXlvUDhMd1VHWjdOb2I3TzdlTzl4Z2k5eGRQTDF4RkExbDI4TkZ2OTVXU2Vhci1DcUw4MWtVaVNYVHZ4c2pQZEFBakxBeDR1d254QnlUSA?oc=5",
-        "summary": "Energy Technologies and Decarbonization in Southeast Asia&nbsp;&nbsp;CSIS | Center for Strategic and International Studies",
-        "published": "2024-09-30",
-        "source": "\"renewable energy solar wind storage southeast asia vietnam thailand indonesia malaysia philippines\" - Google News"
       }
     ],
     "china": [
+      {
+        "title": "China Tianying produces first batch of green methanol at integrated energy project - Renewables Now",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOS1wNm1zNjNIMklUajZnQ2RSbzZkSmpjZUMyaEQ0VlE1c2dsdmRWWlRFQUdOZjBSQzZyQkloSDFwTUJBMVp5SnAxNzJ3V0JPZy1GbjdfZDJKdFdVYllBUU5Ma2pxazRtWVFSNUNvN2JxRzFCNWhtb3BxVUZuUlJiTV9mbE05SFBoWUxnR0dzT2NiaFh1dVpBMjdWS1Q5emg4R05KSWNEZFRKV0RxS2cyTmVpQ0N1MG1vU0FWU2c4Zw?oc=5",
+        "summary": "China Tianying produces first batch of green methanol at integrated energy project&nbsp;&nbsp;Renewables Now",
+        "published": "2026-12-11",
+        "source": "\"china solar wind storage renewable energy new energy\" - Google News"
+      },
+      {
+        "title": "China Huaneng completes ‘typhoon-resistant’ offshore wind-solar demonstration project - pv magazine Global",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYlV3UTNvUmxHeTdKTVBpOC1XaGVaQ2lXT2YxRDVkck1CNlU1U2I3TDJSTlJETUtqV0lDeDBBZUkzZV82Nk85X3BiVkR1MV9QNXZDNHN3dTVyQmpmTzI0d3JVTlg0UDBIa1NSOE5rNG9HWlpFelBXcGNRc0ljQzFrOHdXaE5fRmtXZmV0TkFSOUJ0OHZER21BUjd0NjFpMllzVWpfZzJQNlJ4a3hwcS1aeDQ4NEpxd1VNN1M4Snd4ZU4?oc=5",
+        "summary": "China Huaneng completes ‘typhoon-resistant’ offshore wind-solar demonstration project&nbsp;&nbsp;pv magazine Global",
+        "published": "2026-12-14",
+        "source": "\"china solar wind storage renewable energy new energy\" - Google News"
+      },
+      {
+        "title": "Britain's Energy Storage Push Risks Deepening Dependence on China - Crude Oil Prices Today | OilPrice.com",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNDBUd0J5WDd1b21JUTR0QTV1am51YnNOZkc0ZlFzMG1iSEd6cHU0WUFFWW1POTJGZGlIOXMzMUNzYU5nd3l5QnVSdTFqVjR4MXg1bE1hZG5vTnR2VThVSWdoZFFmQWpsSHlVU3FsbkV2emE1ZDg5X3Iwdk9lTjhDRnhDM0J6b0pTU0RkUXdOYVIxYk1JcnBNVklIQ1F1cGZZTHpnakZ0RkhLUFdUSFBVRFNR0gG3AUFVX3lxTE92eUdoMVpNWkxZbzlqcUNfSlNMdGR1bDh3d1A0UDBrbXluT19fRHlReWFGNHR4SWExYWJTbFlLbU1xTDlzaVVaTnhUUmU4eWRPZGE3U2VCQ25IRmNDWHI4WmtEMG1OWFIyQUlZN2VfMEFLU3hJX0E0b1lGVlNnZHhmR09ubU9EWDk4YXVGWUFsS3ZQWVExUG1jMmVFQXloY1l5XzRyek5lWEE0b3FIa1NSUUdjQ3NFUQ?oc=5",
+        "summary": "Britain's Energy Storage Push Risks Deepening Dependence on China&nbsp;&nbsp;Crude Oil Prices Today | OilPrice.com",
+        "published": "2026-12-13",
+        "source": "\"china solar wind storage renewable energy new energy\" - Google News"
+      },
+      {
+        "title": "Why is China spending 5 trillion yuan to 'transform' its power grid? - CGTN",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU2hBWkFXTEpGQ3FZaFUzLVVOZ29MWHlEay1IOWZUNnA4Qkk3Y0pvdmU4ODYzSDdMNFZwblJPak1OMVV1dk9NRzNreC12Sm5YMGFGRWlCV1J6SE9UeHBwTnlMb0MyY0FDVWM1Wk5qT1pVNWxrR0xzcGMwRXlzM3lIeUJfS3otTU00UGYzcVEyQkJYM1hNdDdfdC11UWZKOXhkdlZCazlvR2xPWDNiN0EwdjJNdVM3X0hLQ0lKUlJnMVA?oc=5",
+        "summary": "Why is China spending 5 trillion yuan to 'transform' its power grid?&nbsp;&nbsp;CGTN",
+        "published": "2026-12-12",
+        "source": "\"china solar wind storage renewable energy new energy\" - Google News"
+      },
+      {
+        "title": "NW China’s Qingyang leverages green power to fuel computing boom - Global Times",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5rV19oR2w1STV1SWR0WG5DRzRNOWpjOXpfX0g4VWJyWldxNVh2WnpvenhjY3hSNHZjdWFFTGJTU2ZmTGRSdmtzTE1aQ0NTUjAxTjBpNWx2RUl3YjZRVVpTTEtB?oc=5",
+        "summary": "NW China’s Qingyang leverages green power to fuel computing boom&nbsp;&nbsp;Global Times",
+        "published": "2026-12-13",
+        "source": "\"china solar wind storage renewable energy new energy\" - Google News"
+      },
+      {
+        "title": "China and Europe Lead a Global Push for Electrification - Crude Oil Prices Today | OilPrice.com",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZXpXNjlidFg2Q1BWdGJGRjhTU0x1SGJXeTJJQlVIN0FiQW1NbXhfSDU2WXB0RGJtendSNGFVTG9JbWZna0dXUlFlNzJtS0M5bi1SdTRyNWJvUXhSaFJnbVBQUzAyaTNWZFV4V1o3VmVrTGtRNmUzeEtfQkZ6M1pSNktpNFBkZ0FoYzYxbDZiWHVQT3B4RkNxRklZcndyZG9XZENZcFdR0gGrAUFVX3lxTE5GQUJkNWIyWjZmdzVzTldPTVJISDZpdENRUm1rZmlaQjdITXBjUThhTy15V3RfbGFrLU5UUzluQVFpQkh6SUsxWlA0ejZSNlhJaGd6SnAwWjlyYTQ1b3JGZTZfTU0xRkdBeUpWMGdITGwwcTg5bDNvdG05eGl5SnNJTzQ2aEJUNlVzemRhb0duUk5FX01pelZNRzJSV29CbVoxUzVWcm0wWFRsWQ?oc=5",
+        "summary": "China and Europe Lead a Global Push for Electrification&nbsp;&nbsp;Crude Oil Prices Today | OilPrice.com",
+        "published": "2026-12-12",
+        "source": "\"china solar wind storage renewable energy new energy\" - Google News"
+      },
+      {
+        "title": "China's offshore wind triumph sets the bar for G20 - CGTN",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZzh2SXlSZmkxMHFiQWtJRkhtWHJfbnlwWmVUdFZVZE9mLXBheGNwZWYtT2NFVzBLQUsyRkRxM25RSEloNDJOZGp6WUdVVXBvelRsVGdzNHA1UUVKYVlWaU9oTDIzWHJpSGY4dEhUX0xJMXNHMXdGOU1VbE5IMHNjb0J0VXppM05UZHFVYnVEdTQtTkdfNERKUEItSFZnX1gyX1V4SGt3NTBiTUU?oc=5",
+        "summary": "China's offshore wind triumph sets the bar for G20&nbsp;&nbsp;CGTN",
+        "published": "2026-12-12",
+        "source": "\"china solar wind storage renewable energy new energy\" - Google News"
+      },
+      {
+        "title": "Chinese tech boosts clean energy transition - China Daily",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JV21Ub3Rrc21VeUlHeEJYZ016cjU5N2dDWk8zb2o0T2VxXzlSbHVPd2NFYlBuNWo2WEgxcU02MUdWaGZLNWctTm5Lb1NEYTNVY2lWWkh5YkNfX3JsUkpleDExTGJMNjNBN216VE9DMGQ1LXktYm5oeXZmbVROdw?oc=5",
+        "summary": "Chinese tech boosts clean energy transition&nbsp;&nbsp;China Daily",
+        "published": "2026-12-13",
+        "source": "\"china solar wind storage renewable energy new energy\" - Google News"
+      },
       {
         "title": "Balancing Renewable Energy Boom and Grid Reliability in China - Baker Institute",
         "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdGdaUXJ6SFNuUVluRXpZRlhsX1lMWkd4cWVfd2FFcTNMdVVOT0VWdUlmazVWWkd4ZXVzS0ZPdl9UVzVwR2toYUpmaEo2YVZSNzdleFc0WC1DVmNON2RROEdsa3Myek82UnVuOEZ2dG5GOXZXU3gtTDYtd2J4SExXS2RaQjZCczJ3UTJsQVFmOUxZTVVDY2h4NkMzWFBjbE0?oc=5",
@@ -158,62 +214,6 @@
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZTV6dXh6Z2VwMTNPbm9DSEppbUNBUXV0dS1pOG9VVjFQZUJ0M3dWS1NiUTd6emtVem51NTFLd0FHQnZVZFpJOHNHMGtPaC1kakJFVFJ0SVJKclRxRjBfUHd2SlpTbDJHODNuc3REOWxEWnZuSHJJRm83MC1WYkJlV2J4NGNRTzQ?oc=5",
         "summary": "China Bets on Renewable Energy to Gain an AI Edge&nbsp;&nbsp;Inside Climate News",
         "published": "2026-11-02",
-        "source": "\"china solar wind storage renewable energy new energy\" - Google News"
-      },
-      {
-        "title": "COP31: The major announcements and renewable energy investments that mark the close of a summit with fossil fuels in dispute - Energía Estratégica",
-        "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPamlOWmdUU0NsTTBuNld1aDdPMEFxMlhad3hqeFpwdFVDcGtUUVpFVTg2bHVtTm5TTU42SkJ0UzU3RmM4Y1AyVW12YzdkcnBZYTluMzJzT2lFcG92bkh6U1VnRy1Zd19LNlVlVnd0a0NLaWtzc2ZWOG00VlU0SlVDeHF4ZkhCNERuVExzV1lKMHRvLXhLR0pQdV9ZSXM5ZGY1Ui1qTXVpWkpueVFaQ2JNUGR1dlpNOTQxNFRXTndOMWM3a2o4dmdPWGtTRVlSd0tjVnV0OF8zeWU4UUNJUkdwUllhbURXMUtTSW0wQnN3em9LTDNud1FrRFFNNV9uZTJnaXc?oc=5",
-        "summary": "COP31: The major announcements and renewable energy investments that mark the close of a summit with fossil fuels in dispute&nbsp;&nbsp;Energía Estratégica",
-        "published": "2026-11-20",
-        "source": "\"china solar wind storage renewable energy new energy\" - Google News"
-      },
-      {
-        "title": "China and Türkiye Sign $15 Billion Renewable Energy Deal at COP31, Target 7 GW of Solar and Wind - CarbonCredits.com",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcHB2NXczZGZIQzIyZmZBdTlTRV90Rm9WSWhoQTY2Z0JQWEV0X2RtMmx5WHREbXZBOHFzRDhHbTFOUjJOQno3cWlHWTlnekk0UWNIQ1BjOGZyMlBBQjJRMUNrTmlTamJRMzZlYkxOWURlalZvZmlWM0Jjcko2c1V5aUs3RXJJdw?oc=5",
-        "summary": "China and Türkiye Sign $15 Billion Renewable Energy Deal at COP31, Target 7 GW of Solar and Wind&nbsp;&nbsp;CarbonCredits.com",
-        "published": "2026-11-17",
-        "source": "\"china solar wind storage renewable energy new energy\" - Google News"
-      },
-      {
-        "title": "China Sets 300 GW New Energy Storage Target For 2030 - TaiyangNews",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM0pLQUZoMzhBaWNXVFJ2WFZSOWh2OGlHNzhuVEhIYVJyR01icS1CVjhXRkx0U1M4QmpxT1ZESjJCMS1xaEMwZENRMHZvTlJrSzJrUm4tTlFzc0pVT2VKcEQ1Y0Q3UVJtM3JEUnZuRzdiY0JBQm9adWYyWmhoelRzZlNyOGhWWUoy?oc=5",
-        "summary": "China Sets 300 GW New Energy Storage Target For 2030&nbsp;&nbsp;TaiyangNews",
-        "published": "2026-11-17",
-        "source": "\"china solar wind storage renewable energy new energy\" - Google News"
-      },
-      {
-        "title": "China Surpasses 2,000 GW of Wind and Solar Capacity – Coal Share Falls Below 50 Percent - Renewable Energy Industry",
-        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNY2xYUmw1My1wS1o5SFhXaXhpal83bTBTdHZtTG0zOUszb3MtTXBzNFBqTE94cENoYnRBWmd4QVVfdHpSbl9UODY5NlpQc01oUi1zY1JxeDR4dGNWUXlPV1g0b1NlSWNaZFMyX2Q5LXhKbVY2OURfajRTWkR5ZFR0TTBVVnNCb2V6OGVqUncwZFBUNElVMTl3VHZneVJCcnlQUUM5dWNmMC1ROHZsekhzazdoNlA5TzN5dGMycjdMN0xQMzA5QmVoZkdfdDdLcGVSY1p2N1N6ZzZlelg5WG9pZ2IzTQ?oc=5",
-        "summary": "China Surpasses 2,000 GW of Wind and Solar Capacity – Coal Share Falls Below 50 Percent&nbsp;&nbsp;Renewable Energy Industry",
-        "published": "2026-10-30",
-        "source": "\"china solar wind storage renewable energy new energy\" - Google News"
-      },
-      {
-        "title": "China signs preliminary deal to invest $15 bln in solar and wind power plants in Turkey, minister says - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeHFseHMwZlVRRk1CcEs5LXZqUlVhVTg0SlpxTENObDFaV3d1djRReVJTNjBWNHhic0VBSWdBOXBPekt2ajZFWS1hakNmcmRUWGd6dnJTeGlwQ0VQNUh6OE9qclNYZVFWaGs0QW8tb2RRbTM1SndDeDg2LWl4SkFQdm5aM3oxLTZ4LWpZWFRBdVk0a0Rjb1ZsWWFtV05zUkdkS0ktbENpNWxfMFN6QmFuQmRLMkdpcF9mMVN4UjQwLTRlNGM?oc=5",
-        "summary": "China signs preliminary deal to invest $15 bln in solar and wind power plants in Turkey, minister says&nbsp;&nbsp;Reuters",
-        "published": "2026-11-12",
-        "source": "\"china solar wind storage renewable energy new energy\" - Google News"
-      },
-      {
-        "title": "Turkey Lines Up 7,000 MW of Solar and Wind Under $15 Billion China Deal - ESG News",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0yRXh4cEVHTEdwWlZxNVhCa2QtejZBT1ZDbGZKUWtnNEJ2QWp5aU5ZT0JFc0FzbTJiMHlQVTJ1Z24xMjlNU2VkaGgyQms1TTlGc1FicHpLc0xnN2Ztd3ZaLW4tZHlSdw?oc=5",
-        "summary": "Turkey Lines Up 7,000 MW of Solar and Wind Under $15 Billion China Deal&nbsp;&nbsp;ESG News",
-        "published": "2026-11-12",
-        "source": "\"china solar wind storage renewable energy new energy\" - Google News"
-      },
-      {
-        "title": "China’s AI Race Against the US Hinges on Harnessing Its Green Energy Advantage - Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83MTd0MGJIalJTNmJrbnBmRHp5TmI5U2N3aEJrNk9YTWM3SVN1cmFXalA3TGVjdHJPUEZNWmlmNXNEUU1IQ1hHOERBcWprd2JiNUFOT2pFc203a1lpRHBCZ29tWHNnRDZ1cGJpcDZueFg?oc=5",
-        "summary": "China’s AI Race Against the US Hinges on Harnessing Its Green Energy Advantage&nbsp;&nbsp;Bloomberg.com",
-        "published": "2026-10-08",
-        "source": "\"china solar wind storage renewable energy new energy\" - Google News"
-      },
-      {
-        "title": "From scale to system꞉ navigating the next phase of China's battery storage - Ember Energy",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMUpLTG9VTmdZV3llTXhOX0czbXlOYkNaX0NTVllfQzhUa2VJaER2Y0Y0RmQtYW1qT05oMl9Ta01NalhVdFZNWEQ0WjhURlhmOVZLY2JTWEsxSE5PbGtmc1RUci1HS0pDXzZOX2pKMzBCcDFSNWxJT0g2Z2xDOHk5cjFYa3RSUlNNdVdsc2xXQWc3elVaV183LXAtZDRzYXRMX3EteGFjby0zRWxGQTRvNHJEd1Y?oc=5",
-        "summary": "From scale to system꞉ navigating the next phase of China's battery storage&nbsp;&nbsp;Ember Energy",
-        "published": "2026-07-16",
         "source": "\"china solar wind storage renewable energy new energy\" - Google News"
       }
     ],
@@ -247,10 +247,10 @@
         "source": "\"renewable energy gigawatt billion investment policy record milestone\" - Google News"
       },
       {
-        "title": "NTPC Plans $178 Billion Investment Through 2037 To Nearly Triple Generation Portfolio To 250 GW - Kotak Neo",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOGtmRzN6T1phRGdvcjhyaHAxenU0SlMyejg0cEJsakdhOHlWRC1NQjBkZU16MUptVGRONEMyVURYbGdGVExyYmEzYnpBRzlRU0JWdUZqR2VXeXBuUlpqaWpEdDVkakRUZW9acUo5UVRVMnF4czR0TXlrTmNpT3FoaXhiWEUxZ24xVDNhV3E5bXd2TnR4YnNZMGhyWWlzT3ZJRm1aNGEwWXkwMldxdkE?oc=5",
-        "summary": "NTPC Plans $178 Billion Investment Through 2037 To Nearly Triple Generation Portfolio To 250 GW&nbsp;&nbsp;Kotak Neo",
-        "published": "2026-07-30",
+        "title": "China Hits Renewable Milestone, But Coal Isn't Going Anywhere - Crude Oil Prices Today | OilPrice.com",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU245OTBtUWlBREU1eUJlVEhQeHEtbzdFSk1BUFFrTXV5ZWYzbWlNczZjQ2hyckFCYXFBSnM1dW9pSlkzU1J3X3UwY2VMemV4VzM2ZEtFYXdEVTMzcUJRQkgzTFhWaGZWckRiRmh2TTVsMXZFbnVpTXlFWnNGTHhkVlhiSGI3R3BXeS15dmtLcXI2dGJZSjhBVEpVTDJQUdIBowFBVV95cUxNYVlGWkN3RWxCWUtFTW5BLWFUaXZTcGlrUkkzb2xGMDNyT1EzSDdoQU00ODBiNGRfTW5veEd4WDZLVG5Ia1BJNU5NcFdrclo5NG91bmJVX2tXNHJ1cmxxMFJJSGhtVkNkbl9HNVVjRkJHcGZKUi1hRkwyaExtNU9WZTlQQWFGc0had1hSWklSMzhlSHdneTA0djRSRzZFZVh3bXVj?oc=5",
+        "summary": "China Hits Renewable Milestone, But Coal Isn't Going Anywhere&nbsp;&nbsp;Crude Oil Prices Today | OilPrice.com",
+        "published": "2026-02-16",
         "source": "\"renewable energy gigawatt billion investment policy record milestone\" - Google News"
       },
       {
@@ -261,10 +261,17 @@
         "source": "\"renewable energy gigawatt billion investment policy record milestone\" - Google News"
       },
       {
-        "title": "Adani Green Energy surpasses 20 GW operational capacity, equals ~14% of India’s utility-scale solar and ~12% of utility solar-wind capacity - Adani",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWG9FVzFUcC1weGR2WXNXSVcxemtqRkdtNkFSb3d2V3FISUZaZDBlX25saVVDWFdrQVE0SW1Eckk4WURNU3MtVnBuZHRVSkVad1ZmSlBPNE8xRlBaNkJrM3FHa3lQM2xGT0JOSGg0djZSUXFtY1o0eTVuX3U4elZzZ2xvQXBkZ2hfT2dMa2hZVWhSUGw0aWxkWlZlWDY1cF9PamFv?oc=5",
-        "summary": "Adani Green Energy surpasses 20 GW operational capacity, equals ~14% of India’s utility-scale solar and ~12% of utility solar-wind capacity&nbsp;&nbsp;Adani",
-        "published": "2026-07-01",
+        "title": "Microsoft Hits 100% Renewable Electricity Milestone With 40GW Clean Energy Portfolio - CarbonCredits.com",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU3hjdXRfNjhPVWdZU1ZZZlRDVE10TmNNd2RiYkZBaWM2LU5jOU1wMlBGTDdmeklKdGRDeV9ZMjV1TXoyZ2c4OHZWMDcyTGlfX3Y5V1YwaVRJbXJfMEVMblJEWWR5ZjdmZC1lenZQNnZrWE93ZFlSbjdXUjlVMF8zUXl2N1FEYnNBOFdBRkMwV1BpVGVDZGVWNTZpd2FTUVB1NUR5UmxjVmZsczdwNFpB?oc=5",
+        "summary": "Microsoft Hits 100% Renewable Electricity Milestone With 40GW Clean Energy Portfolio&nbsp;&nbsp;CarbonCredits.com",
+        "published": "2026-02-24",
+        "source": "\"renewable energy gigawatt billion investment policy record milestone\" - Google News"
+      },
+      {
+        "title": "China's Renewable Energy Boom: Clean Power Capacity Surpasses Fossil Fuels for the First Time in History - Green Fuel Journal",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOU0pDVjZVS1kxWjBlY3BpX05HQ1Z3bl80bjg2TWxQc2V3OTNHSGc2TVI3cWQxNTdCVmk1R3QySWd1Tld4bTJUYmktLVJLeWxwODd2NjVOa3FaMVcta2NFWk4ycUsyaUFpaWh2dnBmemJBcGtldklBM1VGVEFUMEFDb216QjFuMlVkNWVIQmYybnB4SkcwWlZ5MGFBOHVXQUxUb2FKWFprMHlNRFVzaENLZm5Vb2Fwc3Z0NW9fakU4NEhLN0paeGFvS2Vn?oc=5",
+        "summary": "China's Renewable Energy Boom: Clean Power Capacity Surpasses Fossil Fuels for the First Time in History&nbsp;&nbsp;Green Fuel Journal",
+        "published": "2026-02-20",
         "source": "\"renewable energy gigawatt billion investment policy record milestone\" - Google News"
       },
       {
@@ -275,17 +282,10 @@
         "source": "\"renewable energy gigawatt billion investment policy record milestone\" - Google News"
       },
       {
-        "title": "China Hits Renewable Milestone, But Coal Isn't Going Anywhere - Crude Oil Prices Today | OilPrice.com",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU245OTBtUWlBREU1eUJlVEhQeHEtbzdFSk1BUFFrTXV5ZWYzbWlNczZjQ2hyckFCYXFBSnM1dW9pSlkzU1J3X3UwY2VMemV4VzM2ZEtFYXdEVTMzcUJRQkgzTFhWaGZWckRiRmh2TTVsMXZFbnVpTXlFWnNGTHhkVlhiSGI3R3BXeS15dmtLcXI2dGJZSjhBVEpVTDJQUdIBowFBVV95cUxNYVlGWkN3RWxCWUtFTW5BLWFUaXZTcGlrUkkzb2xGMDNyT1EzSDdoQU00ODBiNGRfTW5veEd4WDZLVG5Ia1BJNU5NcFdrclo5NG91bmJVX2tXNHJ1cmxxMFJJSGhtVkNkbl9HNVVjRkJHcGZKUi1hRkwyaExtNU9WZTlQQWFGc0had1hSWklSMzhlSHdneTA0djRSRzZFZVh3bXVj?oc=5",
-        "summary": "China Hits Renewable Milestone, But Coal Isn't Going Anywhere&nbsp;&nbsp;Crude Oil Prices Today | OilPrice.com",
-        "published": "2026-02-16",
-        "source": "\"renewable energy gigawatt billion investment policy record milestone\" - Google News"
-      },
-      {
-        "title": "Biden-Harris Administration Marks Major Milestones for Offshore Wind, Approves Tenth Project - U.S. Department of the Interior (.gov)",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZlBqc0R2cmMxU2M4RThNVWpTTjhOTkJub2s5OVFNcGpHUWs5Smg5V1U5UWNmZTJGVksxUTFFWEZMWEdQRkFTRVhYdzNCdEdtYi02WFJ2RDAyUGFiVS1IeXpSOVpvd19OMTZuSFNKSDI0d0VGVnV5YUtrVzdkSmtSWk1jNXIwclZVT3BORnU1eVBuQnJBV3d3Y0NCR1haNnB5bS1lRVZPVU9fTFVNYVJ4bUhISQ?oc=5",
-        "summary": "Biden-Harris Administration Marks Major Milestones for Offshore Wind, Approves Tenth Project&nbsp;&nbsp;U.S. Department of the Interior (.gov)",
-        "published": "2024-09-05",
+        "title": "India Ranks third globally in Renewable Energy Installed Capacity: Shri Pralhad Joshi - Press Information Bureau",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB0Z1lMMDg0SXBmYWFvNjU1dmpKOHhaanFYcW9aTXlGT2dtak1QcEZTbDdiUTZTNWgteDc0aTdZMl9COTBlNTB3Wnc5T1pIbWVXWjdRMGVtcUxzVmRDbG1HUkl3d0F6UFVhSFVWcU5KV0JfTm9wd1M0TDVBOA?oc=5",
+        "summary": "India Ranks third globally in Renewable Energy Installed Capacity: Shri Pralhad Joshi&nbsp;&nbsp;Press Information Bureau",
+        "published": "2026-04-08",
         "source": "\"renewable energy gigawatt billion investment policy record milestone\" - Google News"
       }
     ]
