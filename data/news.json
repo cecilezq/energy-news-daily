@@ -1,7 +1,28 @@
 {
-  "updated": "2026-12-15 19:59 UTC",
+  "updated": "2026-12-16 12:04 UTC",
   "sections": {
     "global": [
+      {
+        "title": "Hyundai’s next Kona could bring back the electric version after all",
+        "link": "https://electrek.co/2026/12/15/hyundais-next-kona-electric/",
+        "summary": "Hyundai is skipping the typical mid-cycle refresh and giving the Kona a complete overhaul, with a tougher, more SUV-like design and major tech upgrade inside. more…",
+        "published": "2026-12-15",
+        "source": "Electrek"
+      },
+      {
+        "title": "Rivian’s R2 just got $6,000 cheaper – and more range",
+        "link": "https://electrek.co/2026/12/15/rivians-r2-just-got-6000-cheaper-and-more-range/",
+        "summary": "Rivian started inviting reservation holders to order the $51,990 R2 Premium today. And here’s a nice perk of opting for the cheaper of the two R2s – you can drive farther on a charge. more…",
+        "published": "2026-12-15",
+        "source": "Electrek"
+      },
+      {
+        "title": "Mercedes-AMG’s new electric SUV is anything but your typical family hauler [Images]",
+        "link": "https://electrek.co/2026/12/15/mercedes-amgs-new-electric-suv-images/",
+        "summary": "The new electric Mercedes-AMG GLC 53 packs up to 671 hp, rockets to 60 mph in 3.3 seconds, and even mimics the sound and feel of a six-cylinder AMG. more…",
+        "published": "2026-12-15",
+        "source": "Electrek"
+      },
       {
         "title": "This adorable new $16k electric mini pickup truck is actually street legal",
         "link": "https://electrek.co/2026/12/15/this-adorable-new-16k-electric-mini-pickup-truck-is-actually-street-legal/",
@@ -48,27 +69,6 @@
         "title": "Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old",
         "link": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/",
         "summary": "A Tesla Model Y crossed into the path of an oncoming pickup on a Florida highway on Halloween, killing a 12-year-old boy riding inside. Tesla’s own report to federal regulators says Autopilot or “Full Self-Driving” was engaged. Local coverage described a car that veered and a driver who overcorrecte",
-        "published": "2026-12-15",
-        "source": "Electrek"
-      },
-      {
-        "title": "Bosch just launched a super powerful e-bike charger for seriously fast top-ups",
-        "link": "https://electrek.co/2026/12/15/bosch-just-launched-a-super-powerful-e-bike-charger-for-seriously-fast-top-ups/",
-        "summary": "If you’ve ever wished you could treat an e-bike charging stop more like a coffee break, Bosch’s new charger is getting us a lot closer. more…",
-        "published": "2026-12-15",
-        "source": "Electrek"
-      },
-      {
-        "title": "Buick Electra is going global – but will this Chinese-built EV come to the US?",
-        "link": "https://electrek.co/2026/12/15/buick-electra-is-going-global-but-will-this-chinese-built-ev-come-to-the-us/",
-        "summary": "GM announced plans to launch its Buick Electra plug-in vehicles globally this morning, marking the start of the global expansion of the company’s Made-in-China electric cars and ultimately begging the question: will America get a taste? more…",
-        "published": "2026-12-15",
-        "source": "Electrek"
-      },
-      {
-        "title": "Tesla wins EU-wide approval vote for Assisted Driving, formerly ‘FSD’",
-        "link": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/",
-        "summary": "Tesla Assisted Driving, the system Tesla sells as “Full Self-Driving (Supervised)” in the US, can now come to all 27 EU countries after member states voted in favor of an EU-wide approval today. It took eight months from the Dutch regulator’s provisional approval in April. And Tesla had to rename th",
         "published": "2026-12-15",
         "source": "Electrek"
       }
@@ -154,6 +154,13 @@
         "source": "\"china solar wind storage renewable energy new energy\" - Google News"
       },
       {
+        "title": "Could liquid flow batteries solve the energy storage crunch? - New Scientist",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMDA3STN4Z25pbV9wNjlZX1NNcTFYbG9tdGlqNzk4WmpVZlRSWUJGbWU3ZmJBcHAybndjbTlsZmtVWGxaOGhoX3pyRF9mbTZFWVBBS2pTSjNaeG5uZVF5ZXRLMV9OcWNLYjhnQzZwRC15MU5CVzJObDlBZ1AzNklDc0RRU0djbWhlM1QxRHp2c2RBZnlqTVhuVXcySF9IWkpTVzhzd095TWk?oc=5",
+        "summary": "Could liquid flow batteries solve the energy storage crunch?&nbsp;&nbsp;New Scientist",
+        "published": "2026-12-15",
+        "source": "\"china solar wind storage renewable energy new energy\" - Google News"
+      },
+      {
         "title": "China plans new package of policies for renewables support - Renewables Now",
         "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb0Q5ZG56TFNWWUpVT0VpTlh0ODBxNnMwQmFnTGJPczdUY0ZFTE5BVFF4OVdYRmtKUVZ2bEwyZHlIZkZGN3RTSGhKSTdQNHI5bFlFcTlELWFLNWhHZU1MNDVuSFBRcUhOVEhUMVY0R0pQdTFuY25KLVpKWVVYWTdwOVozU3BwejF4V2NpSWZvZUNpYXlyQ3JNSzBtZGhxZ2M?oc=5",
         "summary": "China plans new package of policies for renewables support&nbsp;&nbsp;Renewables Now",
@@ -161,10 +168,10 @@
         "source": "\"china solar wind storage renewable energy new energy\" - Google News"
       },
       {
-        "title": "China Huaneng completes ‘typhoon-resistant’ offshore wind-solar demonstration project - pv magazine Global",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYlV3UTNvUmxHeTdKTVBpOC1XaGVaQ2lXT2YxRDVkck1CNlU1U2I3TDJSTlJETUtqV0lDeDBBZUkzZV82Nk85X3BiVkR1MV9QNXZDNHN3dTVyQmpmTzI0d3JVTlg0UDBIa1NSOE5rNG9HWlpFelBXcGNRc0ljQzFrOHdXaE5fRmtXZmV0TkFSOUJ0OHZER21BUjd0NjFpMllzVWpfZzJQNlJ4a3hwcS1aeDQ4NEpxd1VNN1M4Snd4ZU4?oc=5",
-        "summary": "China Huaneng completes ‘typhoon-resistant’ offshore wind-solar demonstration project&nbsp;&nbsp;pv magazine Global",
-        "published": "2026-12-14",
+        "title": "Surplus solar, wind power could reshape US industrial energy use - pv magazine Global",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTERnNGk0LThhVENFaDRQbTNPVkFzNXI2SDk3eWNraXIwa3lOejJOR1E5OTRCSHktc19rQXhTUXJJWVRjZE5GZVE3czExb1AwaDR1TkJVeVQ4MkY3TTVfN1ZVdzNPWWJWWjVNVnpMNFJPTTlRazB5QTE4d1lEb1FMbGdxaDdOdGZzZnB3bnc1YUZ1b1d5dmtfRTI5VThWakRaODdOOEN3?oc=5",
+        "summary": "Surplus solar, wind power could reshape US industrial energy use&nbsp;&nbsp;pv magazine Global",
+        "published": "2026-12-15",
         "source": "\"china solar wind storage renewable energy new energy\" - Google News"
       },
       {
@@ -189,20 +196,6 @@
         "source": "\"china solar wind storage renewable energy new energy\" - Google News"
       },
       {
-        "title": "New Energy | China powers ahead on next-generation solar panels - South China Morning Post",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWFZkdG83WjJ6Y0djaEFhVDhrQ0VNdlU5cjBheFM5eGtyeGlrZ0h3cFhUQmVPOXRua1p5ZHZnS2NUQzRIRnJWRVM4VHVfUDNoQ3BwbkZiYmR6LW51ajNXdzY4ZDNNSG5jeVpvWjAwOW1qejBTeTZNOS0wRjRDeEJTZnJMQVZ5OURWakptV2xvN05ZN1h0b0ZsekpNaVZnWGxnRF9SbC1R?oc=5",
-        "summary": "New Energy | China powers ahead on next-generation solar panels&nbsp;&nbsp;South China Morning Post",
-        "published": "2026-12-14",
-        "source": "\"china solar wind storage renewable energy new energy\" - Google News"
-      },
-      {
-        "title": "Green ETFs to Watch as China Continues to Dominate Renewable Exports - Zacks Investment Research",
-        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaTdJRXNBU3dhcGxONVVqcUI4SkZ2cG9neDktVFQxdE1vX3dJazhLMllON3VqbVdiVDFhcVRCQy1kdF85X3oza3RYUjZSRGI4SE04bnluX213RS1ibHVqSVdFS2ozWnVTMDZTNEZoT192amk0UC1BTXg4R3ZJcml4X1UyVTFCamV3WkNfNThJLUV5c3I4eTBucUluc1Y5MUU4bVMzY0VJaUxsVXppc0FOUkM5ckthdEVMWmZrV25vRG43bklaRHl3SVdncDlGcFRHcVFkanlscGlEZHJGYzF0TnE2bDZ6aUZXSnc?oc=5",
-        "summary": "Green ETFs to Watch as China Continues to Dominate Renewable Exports&nbsp;&nbsp;Zacks Investment Research",
-        "published": "2026-12-15",
-        "source": "\"china solar wind storage renewable energy new energy\" - Google News"
-      },
-      {
         "title": "NW China’s Qingyang leverages green power to fuel computing boom - Global Times",
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5rV19oR2w1STV1SWR0WG5DRzRNOWpjOXpfX0g4VWJyWldxNVh2WnpvenhjY3hSNHZjdWFFTGJTU2ZmTGRSdmtzTE1aQ0NTUjAxTjBpNWx2RUl3YjZRVVpTTEtB?oc=5",
         "summary": "NW China’s Qingyang leverages green power to fuel computing boom&nbsp;&nbsp;Global Times",
@@ -215,16 +208,16 @@
         "summary": "Chinese tech boosts clean energy transition&nbsp;&nbsp;China Daily",
         "published": "2026-12-13",
         "source": "\"china solar wind storage renewable energy new energy\" - Google News"
+      },
+      {
+        "title": "Balancing Renewable Energy Boom and Grid Reliability in China - Baker Institute",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdGdaUXJ6SFNuUVluRXpZRlhsX1lMWkd4cWVfd2FFcTNMdVVOT0VWdUlmazVWWkd4ZXVzS0ZPdl9UVzVwR2toYUpmaEo2YVZSNzdleFc0WC1DVmNON2RROEdsa3Myek82UnVuOEZ2dG5GOXZXU3gtTDYtd2J4SExXS2RaQjZCczJ3UTJsQVFmOUxZTVVDY2h4NkMzWFBjbE0?oc=5",
+        "summary": "Balancing Renewable Energy Boom and Grid Reliability in China&nbsp;&nbsp;Baker Institute",
+        "published": "2026-11-16",
+        "source": "\"china solar wind storage renewable energy new energy\" - Google News"
       }
     ],
     "major_events": [
-      {
-        "title": "Solar Surpasses Coal as China’s Top Source of Power Capacity - Energy Connects",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTGR5aFk2YkhRbHJjOHJmUHdkQ3F3YlRTeW1zU184U0NzWWdrTlRMUE95d2VpU1pRc05BNmFZY2N0eGhrMFpReE9sbFQzYkJsRHd0Z2toa0hSUndjYko0VlpxQWZIYVpWWmNJazNlNE5fdWw3SDRHaktReUdtT3ZHTVo3cDhYV3VjY3lEaE9zc29RVUUzVWhpd19MRTNXcXRqUFQ2ajV1bFVxY2pZWlJ3aHNLUkZNUXRRTFE0cnprenQ?oc=5",
-        "summary": "Solar Surpasses Coal as China’s Top Source of Power Capacity&nbsp;&nbsp;Energy Connects",
-        "published": "2026-09-01",
-        "source": "\"renewable energy gigawatt billion investment policy record milestone\" - Google News"
-      },
       {
         "title": "New York hits solar energy milestone - WWNY",
         "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBfT0ZNdF9CSGJHdnF4dmJIMDA2V0RObGJPcGRfY3FrVmg5T2I4ZlNhVnkzV29iU2xkcGVaeFdmX2tpUnJYd1ZvQVZoUXRmYUN2T043aFd5NzFxTmtqYUJlRlZRYloxdFdLbUU4R29BQXBiMmJobnByaUZKMA?oc=5",
@@ -233,17 +226,10 @@
         "source": "\"renewable energy gigawatt billion investment policy record milestone\" - Google News"
       },
       {
-        "title": "Renewable Energy - Invest India",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPQXAyVEtKOEFXa1hxX3J4akFQazE2a21BekVLOTFQT25GYllvWHhMWERoM2pxR3ZKQ0VXU0ZLU254NE8xeHNaUVJUcmFfdTRud0Z4M2Y2Y3FXdGtKUHlRMm1ITVY?oc=5",
-        "summary": "Renewable Energy&nbsp;&nbsp;Invest India",
-        "published": "2026-07-20",
-        "source": "\"renewable energy gigawatt billion investment policy record milestone\" - Google News"
-      },
-      {
-        "title": "China Hits Renewable Milestone, But Coal Isn't Going Anywhere - Crude Oil Prices Today | OilPrice.com",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU245OTBtUWlBREU1eUJlVEhQeHEtbzdFSk1BUFFrTXV5ZWYzbWlNczZjQ2hyckFCYXFBSnM1dW9pSlkzU1J3X3UwY2VMemV4VzM2ZEtFYXdEVTMzcUJRQkgzTFhWaGZWckRiRmh2TTVsMXZFbnVpTXlFWnNGTHhkVlhiSGI3R3BXeS15dmtLcXI2dGJZSjhBVEpVTDJQUdIBowFBVV95cUxNYVlGWkN3RWxCWUtFTW5BLWFUaXZTcGlrUkkzb2xGMDNyT1EzSDdoQU00ODBiNGRfTW5veEd4WDZLVG5Ia1BJNU5NcFdrclo5NG91bmJVX2tXNHJ1cmxxMFJJSGhtVkNkbl9HNVVjRkJHcGZKUi1hRkwyaExtNU9WZTlQQWFGc0had1hSWklSMzhlSHdneTA0djRSRzZFZVh3bXVj?oc=5",
-        "summary": "China Hits Renewable Milestone, But Coal Isn't Going Anywhere&nbsp;&nbsp;Crude Oil Prices Today | OilPrice.com",
-        "published": "2026-02-16",
+        "title": "Solar Surpasses Coal as China’s Top Source of Power Capacity - Energy Connects",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTGR5aFk2YkhRbHJjOHJmUHdkQ3F3YlRTeW1zU184U0NzWWdrTlRMUE95d2VpU1pRc05BNmFZY2N0eGhrMFpReE9sbFQzYkJsRHd0Z2toa0hSUndjYko0VlpxQWZIYVpWWmNJazNlNE5fdWw3SDRHaktReUdtT3ZHTVo3cDhYV3VjY3lEaE9zc29RVUUzVWhpd19MRTNXcXRqUFQ2ajV1bFVxY2pZWlJ3aHNLUkZNUXRRTFE0cnprenQ?oc=5",
+        "summary": "Solar Surpasses Coal as China’s Top Source of Power Capacity&nbsp;&nbsp;Energy Connects",
+        "published": "2026-09-01",
         "source": "\"renewable energy gigawatt billion investment policy record milestone\" - Google News"
       },
       {
@@ -254,24 +240,10 @@
         "source": "\"renewable energy gigawatt billion investment policy record milestone\" - Google News"
       },
       {
-        "title": "Microsoft Hits 100% Renewable Electricity Milestone With 40GW Clean Energy Portfolio - CarbonCredits.com",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU3hjdXRfNjhPVWdZU1ZZZlRDVE10TmNNd2RiYkZBaWM2LU5jOU1wMlBGTDdmeklKdGRDeV9ZMjV1TXoyZ2c4OHZWMDcyTGlfX3Y5V1YwaVRJbXJfMEVMblJEWWR5ZjdmZC1lenZQNnZrWE93ZFlSbjdXUjlVMF8zUXl2N1FEYnNBOFdBRkMwV1BpVGVDZGVWNTZpd2FTUVB1NUR5UmxjVmZsczdwNFpB?oc=5",
-        "summary": "Microsoft Hits 100% Renewable Electricity Milestone With 40GW Clean Energy Portfolio&nbsp;&nbsp;CarbonCredits.com",
-        "published": "2026-02-24",
-        "source": "\"renewable energy gigawatt billion investment policy record milestone\" - Google News"
-      },
-      {
-        "title": "$2.16 trillion power boom: Who's investing, where the money is going —and why it matters - Gulf News",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOam90c0JTTldBeHR3T1hzYmJYdHdFZHhaVko3X28yVE5RNlVSWnVhZXI4SUhzSENObDlUZG1mSWl3ODhEblNhTjdhejdDTFpzaE5NczhuSUF4ZXJ4VkxCaVFkUXFDTlM4ZWZRN1BQckdQbWRKNFE1NmlmRDlqakVETUZWQVJkU3ZTLUd6bFZjbGVTTXFzU2xJMld6QlVTb1FIUEFSYm45eVduOGt2MlI0R3R5UzVlN1pzY3AxSkxBLVFtQ0NBdmRicHMyUy1NS0tXSXRNag?oc=5",
-        "summary": "$2.16 trillion power boom: Who's investing, where the money is going —and why it matters&nbsp;&nbsp;Gulf News",
-        "published": "2026-06-29",
-        "source": "\"renewable energy gigawatt billion investment policy record milestone\" - Google News"
-      },
-      {
-        "title": "China's Renewable Energy Boom: Clean Power Capacity Surpasses Fossil Fuels for the First Time in History - Green Fuel Journal",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOU0pDVjZVS1kxWjBlY3BpX05HQ1Z3bl80bjg2TWxQc2V3OTNHSGc2TVI3cWQxNTdCVmk1R3QySWd1Tld4bTJUYmktLVJLeWxwODd2NjVOa3FaMVcta2NFWk4ycUsyaUFpaWh2dnBmemJBcGtldklBM1VGVEFUMEFDb216QjFuMlVkNWVIQmYybnB4SkcwWlZ5MGFBOHVXQUxUb2FKWFprMHlNRFVzaENLZm5Vb2Fwc3Z0NW9fakU4NEhLN0paeGFvS2Vn?oc=5",
-        "summary": "China's Renewable Energy Boom: Clean Power Capacity Surpasses Fossil Fuels for the First Time in History&nbsp;&nbsp;Green Fuel Journal",
-        "published": "2026-02-20",
+        "title": "China Hits Renewable Milestone, But Coal Isn't Going Anywhere - Crude Oil Prices Today | OilPrice.com",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU245OTBtUWlBREU1eUJlVEhQeHEtbzdFSk1BUFFrTXV5ZWYzbWlNczZjQ2hyckFCYXFBSnM1dW9pSlkzU1J3X3UwY2VMemV4VzM2ZEtFYXdEVTMzcUJRQkgzTFhWaGZWckRiRmh2TTVsMXZFbnVpTXlFWnNGTHhkVlhiSGI3R3BXeS15dmtLcXI2dGJZSjhBVEpVTDJQUdIBowFBVV95cUxNYVlGWkN3RWxCWUtFTW5BLWFUaXZTcGlrUkkzb2xGMDNyT1EzSDdoQU00ODBiNGRfTW5veEd4WDZLVG5Ia1BJNU5NcFdrclo5NG91bmJVX2tXNHJ1cmxxMFJJSGhtVkNkbl9HNVVjRkJHcGZKUi1hRkwyaExtNU9WZTlQQWFGc0had1hSWklSMzhlSHdneTA0djRSRzZFZVh3bXVj?oc=5",
+        "summary": "China Hits Renewable Milestone, But Coal Isn't Going Anywhere&nbsp;&nbsp;Crude Oil Prices Today | OilPrice.com",
+        "published": "2026-02-16",
         "source": "\"renewable energy gigawatt billion investment policy record milestone\" - Google News"
       },
       {
@@ -282,10 +254,38 @@
         "source": "\"renewable energy gigawatt billion investment policy record milestone\" - Google News"
       },
       {
+        "title": "$2.16 trillion power boom: Who's investing, where the money is going —and why it matters - Gulf News",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOam90c0JTTldBeHR3T1hzYmJYdHdFZHhaVko3X28yVE5RNlVSWnVhZXI4SUhzSENObDlUZG1mSWl3ODhEblNhTjdhejdDTFpzaE5NczhuSUF4ZXJ4VkxCaVFkUXFDTlM4ZWZRN1BQckdQbWRKNFE1NmlmRDlqakVETUZWQVJkU3ZTLUd6bFZjbGVTTXFzU2xJMld6QlVTb1FIUEFSYm45eVduOGt2MlI0R3R5UzVlN1pzY3AxSkxBLVFtQ0NBdmRicHMyUy1NS0tXSXRNag?oc=5",
+        "summary": "$2.16 trillion power boom: Who's investing, where the money is going —and why it matters&nbsp;&nbsp;Gulf News",
+        "published": "2026-06-29",
+        "source": "\"renewable energy gigawatt billion investment policy record milestone\" - Google News"
+      },
+      {
         "title": "India Ranks third globally in Renewable Energy Installed Capacity: Shri Pralhad Joshi - Press Information Bureau",
         "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB0Z1lMMDg0SXBmYWFvNjU1dmpKOHhaanFYcW9aTXlGT2dtak1QcEZTbDdiUTZTNWgteDc0aTdZMl9COTBlNTB3Wnc5T1pIbWVXWjdRMGVtcUxzVmRDbG1HUkl3d0F6UFVhSFVWcU5KV0JfTm9wd1M0TDVBOA?oc=5",
         "summary": "India Ranks third globally in Renewable Energy Installed Capacity: Shri Pralhad Joshi&nbsp;&nbsp;Press Information Bureau",
         "published": "2026-04-08",
+        "source": "\"renewable energy gigawatt billion investment policy record milestone\" - Google News"
+      },
+      {
+        "title": "U.S. Emissions Rose 2.4% in 2025 While China and India Hit Historic Coal Milestones - Earth911",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORDZxVS1MX0NERm5LbFR4c2JJdmhLbzJTclF2S3JjdVdPSEhwZEh1ZkhfbGtjOVhPbkItLWgzdkRHY2MyRDl4cTR1YXFLNHVPQTdmV18yX2Rid3dPcEVFUV81RGJwUUpwRVpmR2tBa29mc0xjUzhzSERWWUVlVkxncElvYnNuSDRpZWV4ZDNLZTMtRlg2MFdpTlVlYnhLenFPS2JUaFJZWnJ3QnN3NDRleTN3c1VrQQ?oc=5",
+        "summary": "U.S. Emissions Rose 2.4% in 2025 While China and India Hit Historic Coal Milestones&nbsp;&nbsp;Earth911",
+        "published": "2026-01-19",
+        "source": "\"renewable energy gigawatt billion investment policy record milestone\" - Google News"
+      },
+      {
+        "title": "As Trump embraces dirty fossil fuels, California hits major clean energy milestone, invests over $100 million more in proven technologies - California State Portal | CA.gov",
+        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNYnVldjIxN2hqZ2hxWnA5eXQxdnB6YjdXV05aNndrNzNQa2dOQVYwQ2VqdXpJeE4zcjFocU1xSVpvbngzUFJManExMjI5UWtXeWNhaEh6QmhXQk1ibURsWGxrdTg5SmlQdG5WMU9YbWNOX1gwbS1aY3l2NXBJMTVNUGdLc2lIaHlFY0thd0NjeEQ0MmFqMG95Vi1YZEw5VFByMEwxR1VFcUJZTnUtb1F2RzZQSzM4MTZyWS10NTZ6ay05djJrbFRrNm53MGNaSXBsZEZ0WE5vMzJxVlJTRzBBTUdEdk9OeE4xSVJVaXJEejZaMWtDTnZkUWxtREoxZw?oc=5",
+        "summary": "As Trump embraces dirty fossil fuels, California hits major clean energy milestone, invests over $100 million more in proven technologies&nbsp;&nbsp;California State Portal | CA.gov",
+        "published": "2025-10-09",
+        "source": "\"renewable energy gigawatt billion investment policy record milestone\" - Google News"
+      },
+      {
+        "title": "China's Renewable Energy Boom: Clean Power Capacity Surpasses Fossil Fuels for the First Time in History - Green Fuel Journal",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOU0pDVjZVS1kxWjBlY3BpX05HQ1Z3bl80bjg2TWxQc2V3OTNHSGc2TVI3cWQxNTdCVmk1R3QySWd1Tld4bTJUYmktLVJLeWxwODd2NjVOa3FaMVcta2NFWk4ycUsyaUFpaWh2dnBmemJBcGtldklBM1VGVEFUMEFDb216QjFuMlVkNWVIQmYybnB4SkcwWlZ5MGFBOHVXQUxUb2FKWFprMHlNRFVzaENLZm5Vb2Fwc3Z0NW9fakU4NEhLN0paeGFvS2Vn?oc=5",
+        "summary": "China's Renewable Energy Boom: Clean Power Capacity Surpasses Fossil Fuels for the First Time in History&nbsp;&nbsp;Green Fuel Journal",
+        "published": "2026-02-20",
         "source": "\"renewable energy gigawatt billion investment policy record milestone\" - Google News"
       }
     ]
